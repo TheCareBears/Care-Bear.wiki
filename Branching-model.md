@@ -8,7 +8,7 @@ For the branching model we chose Git flow because it is easy to use and understa
 
 # How to use
 
-The first thing that you need to do is to initialise git flow, you can do that by going into your empty repository and typing:** git flow init **
+The first thing that you need to do is to initialise git flow, you can do that by going into your empty repository and typing: **git flow init**
 For more information you can refer to these links for more information:
 - https://danielkummer.github.io/git-flow-cheatsheet/
 - https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
