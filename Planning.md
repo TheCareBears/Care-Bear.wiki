@@ -1,5 +1,9 @@
 ## Sprint Planning
-![image](https://github.com/TheCareBears/Cear-Bear/assets/112810613/d99a5678-5ca5-4252-a0ed-9c81f0d13634)
+### Sprint 1
+![image](https://github.com/TheCareBears/Cear-Bear/assets/112810613/921f2b6b-1d8e-432b-84eb-3544a26778ee)
+
+
+
 
 
 
@@ -13,6 +17,19 @@
 * Every team member will have tasks listed on the calendar, allowing everyone to easily view each other's assignments and track the development progress.
 * Every sprint will have one or more goals depending on how much we accomplished.
 * The working hours would be from 10AM to 16PM.
+
+
+
+### Sprint 2
+![image](https://github.com/TheCareBears/Cear-Bear/assets/112810613/c2ad5776-feb7-4a65-9832-6a30efb0d338)
+
+
+
+
+
+### Sprint 3
+![image](https://github.com/TheCareBears/Cear-Bear/assets/112810613/6e5e9086-0fb7-421d-a6f4-dc2d0126e48a)
+
 
 ## Year planning 
 
