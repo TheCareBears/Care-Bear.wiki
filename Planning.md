@@ -19,7 +19,7 @@
 
 * Every team member will have tasks listed on the calendar, allowing everyone to easily view each other's assignments and track the development progress.
 * Every sprint will have one or more goals depending on how much we accomplished.
-* The working hours would be from 10AM to 16PM.
+* The working hours would be from 10AM to 17PM.
 
 
 
