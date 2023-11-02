@@ -1,4 +1,4 @@
-Welcome to the Cear-Bear wiki!
+Welcome to the Care-Bear wiki!
 
 # Team Members 
 * Zajti Aris
