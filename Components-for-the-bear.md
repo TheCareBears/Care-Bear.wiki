@@ -5,4 +5,7 @@
 * a microSD card as memory
 * USB port as power supply 
  
+Command to start the alexa pi
+cd $HOME/sdk-folder/sdk-build/
+./SampleApplications/ConsoleSampleApplication/src/SampleApp ./Integration/AlexaClientSDKConfig.json DEBUG9
  
