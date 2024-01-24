@@ -36,6 +36,8 @@ After you are done with it you can merge it into main using: **git flow release 
 Just like before in the quotes you put the corresponding version.
 This command will merge into **Main/Master** and **Develop** and will delete the release branch.
 
+To check out a previous release branch you can use **git checkout tags/TAG_NAME**
+
 ### Hot-Fix 
 
 The Hot-Fix branch is used to fix bugs from main/master. **The branch is forked directly from main/master** and it will be merged into Main/Master or Release with a new tag and on Develop. 
