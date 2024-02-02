@@ -197,3 +197,148 @@
 * As a developer, I intend to incorporate gamification elements to make mood tracking and self-improvement more engaging. 
 
 * As a developer, I aim to add a feature that provides recommendations for self-care activities based on the user's mood.  
+
+## User stories and in which release they were used and how:
+
+### Release 1:
+**Goals:**
+- Main page with buttons
+- Journal page
+- Task page
+- Mood page
+
+**User stories and tasks:**
+* As a user, I would like a dedicated journaling page in the app to conveniently record my thoughts and emotions.  
+
+  * Create a journal page 
+
+  * Connect the journal page with the database 
+
+  * Make a new page for the journal entries 
+
+  * create a form so the user can add a new journal 
+
+  * create a form so the user can add a new journal entry 
+
+  * create a button so that the user can delete a journal entry 
+
+  * create a button so the user can edit a journal entry 
+
+  * create a button so the user can delete a journal 
+
+* As a user, I seek a task-tracking page in the app to efficiently organize my daily activities. 
+
+  * Create a task page 
+
+  * Connect the task page with the database 
+
+  * connect the tasks with a calendar 
+
+  * create a form for the users to add a task 
+
+  * create a delete button for the task	  
+
+* As a user, I aim to track my mood daily within the app to monitor my emotional well-being and progress. 
+
+  * Create a Mood page 
+
+  * Create a mood selector with images 
+
+  * Create a button to register your mood 
+
+* As a user, I appreciate the app recommending mindfulness exercises and activities based on my mood and stress levels. 
+
+  * Create pages to help you improve your mood 
+
+* As a user, I value easy navigation in the app to ensure a user-friendly experience. 
+
+  * Create a navigation bar at the top of the screen 
+
+  * Create a main page for easy access to other pages 
+
+  * Create Mood tracker to see your most recent moods 
+
+  * Create a Task tracker to show your most recent moods 
+
+### Release 2:
+
+**Goals:**
+
+- Properly structure and improve all the pages 
+
+- Improve and modify the styling of all the page 
+
+- Add voice recognition to main page 
+
+**User stories and tasks:**
+
+* As a developer, my plan is to create a 'daily check-in' feature that captures user moods at regular intervals, providing insights into their emotional cycles 
+
+     * Create a mood page  
+
+     * Create a mood selector with different mood images 
+
+     * Connect the moods to the database 
+
+     * Create a mood entry that gets information about each mood from the database 
+
+     * Create the mood entry page so the user can see that most recent mood 
+
+* As a developer, my objective is to create a calming user interface in the app to ensure stress-free interaction.   
+
+     * Create all pages 
+
+     * Using calming background to style the page making more user friendly 
+
+     * Using the heuristic visibility to help making the page more user friendly 
+
+     * Using appropriate colors on the pages 
+
+* As a user, I want user-friendly navigation in the app to ensure a seamless experience.   
+
+     * Create a navigation bar 
+
+     * Link all the page to the nav bar 
+
+     * Using   calm and soothing color to style the nav bar 
+
+     * Make the links on the nav have change color to indicate the user is on s specific page 
+
+* As a user, I want the ability to set reminders for my upcoming activities.   
+
+    * Create a task page 
+
+    * Connect the task page with the database 
+
+    * create a form for the users to add a task 
+
+    * Set the time on the form 
+
+    * Connect the task to the calendar so the task can be seen on the calendar 
+
+### Release 3:
+
+**Goals:**
+
+- Get the Bear talking and Listening 
+
+- Finish the website 
+
+**User stories and tasks:**
+
+* As a developer I want to create a bear that will talk and listen to the user so that it can be more appealing to younger people. 
+
+     * Add a microphone to the raspberry pi 
+
+     * Configure an AI to listen to voice commands 
+
+     * Configure an AI to respond after voice commands are given 
+
+* As a user, I want to see personalized activities for my stress so that I can have a better overview of how I am doing. 
+
+     * Create an Advice page 
+
+     * Create different results based on the answers 
+
+
+
